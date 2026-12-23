@@ -3,7 +3,7 @@
 </p>
  
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=800&lines=Data+Analyst+%7C+SQL+%2B+Python+%2B+Power+BI;Business+Analysis+%7C+Insights+to+Recommendations;Data+Science+%7C+Churn+Prediction;Data+Engineering+%7C+ETL+and+Data+Quality" alt="Roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1500&color=22D3EE&center=true&vCenter=true&width=850&lines=Business+Analyst+%7C+Data+Analyst+%7C+Machine+Learning+Engineer" alt="Business Analyst | Data Analyst | Machine Learning Engineer"/>
 </p>
  
 <p align="center">
