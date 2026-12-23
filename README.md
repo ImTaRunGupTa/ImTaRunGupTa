@@ -34,59 +34,6 @@
  
 ---
  
-<h3 align="center">🎯 Pick Your View</h3>
- 
-<p align="center"><i>Click the role you are hiring for.</i></p>
- 
-<details>
-<summary>📊 <b>Data Analyst</b> · <i>"What happened, and why?"</i></summary>
-<br>
- 
-I check the data before I trust it, then turn it into something people can read.
- 
-- 🔎 **[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA):** audited *168K rows* with *62 SQL queries* and flagged *2,268 duplicates*
-- 📈 **[Dashboard](https://github.com/ImTaRunGupTa/E-Commerce_Sales_DashBoard):** star schema and *15+ DAX measures* for AOV, ASP and repeat rate
-- 📣 **[Marketing Performance](https://github.com/ImTaRunGupTa/Market_Performance_Analysis):** compared spend, revenue and conversions across *4 channels*
- 
-</details>
- 
-<details>
-<summary>💼 <b>Business Analyst</b> · <i>"So what should we do?"</i></summary>
-<br>
- 
-I connect numbers to a decision and explain it to the people who act on it.
- 
-- 💰 **[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA):** repeat customers drove ***82.1% of revenue***, so I recommended a retention-led strategy
-- 🤝 **Convin:** reports to PMs and CSMs flagged ***40+ issues*** for product fixes
-- 🎯 **Momento:** segmented leads for 3 campaigns, cutting time-to-contact by about ***25%***
- 
-</details>
- 
-<details>
-<summary>🤖 <b>Data Science</b> · <i>"What happens next?"</i></summary>
-<br>
- 
-I build models and report how well they really perform.
- 
-- 📉 **[Customer Churn](https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics):** Random Forest with ***84% accuracy***, *73% recall* and *0.89 ROC-AUC*
-- 🗣️ **Convin:** NLP keyword and phrase analysis raised issue detection coverage by about *20%*
-- 🏆 **Decode-X:** *2nd position* in a Machine Learning hackathon
- 
-</details>
- 
-<details>
-<summary>⚙️ <b>Data Engineering</b> · <i>"Can we trust the pipeline?"</i></summary>
-<br>
- 
-I am building on strong SQL and data quality habits.
- 
-- 🧱 **ETL concepts:** source-to-target flow, inserts and upserts
-- ✅ **[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA):** checks for nulls, duplicates, business rules and outliers
-- 🎬 **[Streaming Content](https://github.com/ImTaRunGupTa/Streaming_Content_Analytics):** cleaned and standardized two catalogs in *Power Query*
- 
-</details>
- 
----
  
 <h3 align="center">💼 Experience</h3>
  
@@ -95,6 +42,57 @@ I am building on strong SQL and data quality habits.
  
 **Growth Analyst Intern** · *Momento (Humora Technologies)* · <sub><code>Feb 2026 – May 2026</code></sub>
 > Cleaned **250+ lead records** in Excel and improved demo scheduling success by about **20%**.
+ 
+---
+ 
+<h3 align="center">🎯 Pick Your View</h3>
+ 
+<p align="center"><i>Click the role you are hiring for.</i></p>
+ 
+<details>
+<summary>💼 <b>Business Analyst</b> · <i>"So what should we do?"</i></summary>
+<br>
+ 
+**Product issue reporting** · *Convin* · <sub><code>Oct 2026 – Present</code></sub>
+> Sent reports to PMs and CSMs that flagged **40+ issues** for product fixes.
+ 
+**Lead segmentation** · *Momento* · <sub><code>Feb 2026 – May 2026</code></sub>
+> Segmented leads for 3 campaigns, cutting time-to-contact by about **25%**.
+ 
+**Retention strategy** · *[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA)* · <sub><code>Project</code></sub>
+> Found repeat customers drove **82.1% of revenue** and recommended a retention-led strategy.
+ 
+</details>
+ 
+<details>
+<summary>🤖 <b>Machine Learning Engineer</b> · <i>"What happens next?"</i></summary>
+<br>
+ 
+**Churn prediction** · *[Customer Churn](https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics)* · <sub><code>Project</code></sub>
+> Built a Random Forest model with **84% accuracy**, *73% recall* and *0.89 ROC-AUC*.
+ 
+**NLP issue detection** · *Convin* · <sub><code>Oct 2026 – Present</code></sub>
+> Keyword and phrase analysis raised issue detection coverage by about **20%**.
+ 
+**Machine Learning hackathon** · *Decode-X* · <sub><code>Achievement</code></sub>
+> Finished in **2nd position**.
+ 
+</details>
+ 
+<details>
+<summary>📊 <b>Data Analyst</b> · <i>"What happened, and why?"</i></summary>
+<br>
+ 
+**Data quality audit** · *[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA)* · <sub><code>SQL project</code></sub>
+> Audited *168K rows* with **62 SQL queries** and flagged **2,268 duplicates**.
+ 
+**Sales dashboard** · *[Power BI](https://github.com/ImTaRunGupTa/E-Commerce_Sales_DashBoard)* · <sub><code>Dashboard project</code></sub>
+> Built a star schema and **15+ DAX measures** for AOV, ASP and repeat rate.
+ 
+**Channel comparison** · *[Marketing Performance](https://github.com/ImTaRunGupTa/Market_Performance_Analysis)* · <sub><code>Project</code></sub>
+> Compared spend, revenue and conversions across **4 channels**.
+ 
+</details>
  
 ---
  
