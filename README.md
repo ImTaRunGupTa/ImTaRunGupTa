@@ -22,23 +22,20 @@
  
 ---
  
-## 👋 About Me
+<h2 align="center">👋 About Me</h2>
  
-```python
-tarun = {
-    "education": "B.Tech, PDPM IIITDM Jabalpur (2027) | CPI 8.3",
-    "now": "Data Labs Intern @ Convin",
-    "before": "Growth Analyst Intern @ Momento",
-    "core": ["SQL", "Python", "Power BI", "Excel"],
-    "goal": "Turn messy data into clear decisions",
-}
-```
+<p align="center">
+  🎓 B.Tech, PDPM IIITDM Jabalpur (2027) &nbsp;•&nbsp; CPI 8.3<br>
+  💼 Data Labs Intern at <b>Convin</b><br>
+  📌 Previously Growth Analyst Intern at <b>Momento</b><br>
+  🎯 Turning messy data into clear decisions
+</p>
  
 ---
  
-## 🎯 Pick Your View
+<h2 align="center">🎯 Pick Your View</h2>
  
-*Click the role you are hiring for.*
+<p align="center"><i>Click the role you are hiring for.</i></p>
  
 <details>
 <summary><b>📊 Data Analyst</b></summary>
@@ -82,22 +79,17 @@ tarun = {
  
 ---
  
-## 🔄 How I Work
+<h2 align="center">🔄 How I Work</h2>
  
-```mermaid
-flowchart LR
-    A[❓ Business Question] --> B[📥 Extract]
-    B --> C[🧹 Clean and Validate]
-    C --> D[🔍 Analyze]
-    D --> E[🤖 Model]
-    D --> F[📊 Dashboard]
-    E --> G[💡 Recommendation]
-    F --> G
-```
+<p align="center">
+  <img src="./assets/pipeline.svg" width="100%" alt="Question, extract, clean, analyze, visualize, decide"/>
+</p>
  
 ---
  
-## 🚀 Project Showcase
+<h2 align="center">🚀 Project Showcase</h2>
+ 
+<div align="center">
  
 | Project | What it answers | Tools |
 |---------|-----------------|-------|
@@ -106,35 +98,32 @@ flowchart LR
 | [📣 Marketing Performance](https://github.com/ImTaRunGupTa/Market_Performance_Analysis) | Which channels perform? | Python, Power BI |
 | [🎬 Streaming Content](https://github.com/ImTaRunGupTa/Streaming_Content_Analytics) | How do Netflix and Prime compare? | Power BI, Power Query, DAX |
  
+</div>
+ 
 ---
  
-## 🛠 Toolbox
+<h2 align="center">🛠 Toolbox</h2>
  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,sklearn&theme=dark"/>
-  <br><br>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+  <img src="./assets/toolbox.svg" width="100%" alt="SQL, SQL Server, MySQL, Excel, Power BI, DAX, Power Query, Tableau, Python, Pandas, NumPy, Seaborn, Scikit-learn, SciPy, Matplotlib, Statistics, Git, GitHub, Jupyter, VS Code"/>
 </p>
  
 ---
  
-## 📈 GitHub Activity
+<h2 align="center">📈 GitHub Activity</h2>
  
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ImTaRunGupTa&theme=react-dark&hide_border=true&area=true" width="100%"/>
-  <img src="https://streak-stats.demolab.com?user=ImTaRunGupTa&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=ImTaRunGupTa&theme=tokyonight&hide_border=true&hide_longest_streak=true" alt="Contributions and current streak"/>
 </p>
  
+<!-- Remove this comment's opening and closing lines after the "Generate snake" action succeeds
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ImTaRunGupTa/ImTaRunGupTa/output/snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/ImTaRunGupTa/ImTaRunGupTa/output/snake.svg" alt="Contribution snake"/>
-  </picture>
+  <img src="https://raw.githubusercontent.com/ImTaRunGupTa/ImTaRunGupTa/output/snake-dark.svg" alt="Contribution snake"/>
+</p>
+-->
+ 
+<p align="center">
+  <a href="https://github.com/ImTaRunGupTa?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20my%20repositories-2563EB?style=for-the-badge&logo=github"/></a>
 </p>
  
 <p align="center">
