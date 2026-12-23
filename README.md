@@ -48,6 +48,21 @@
 <h3 align="center">🎯 Pick Your View</h3>
  
 <p align="center"><i>Click the role you are hiring for.</i></p>
+
+<details>
+<summary>📊 <b>Data Analyst</b> · <i>"What happened, and why?"</i></summary>
+<br>
+ 
+**Data quality audit** · *[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA)* · <sub><code>SQL project</code></sub>
+> Audited *168K rows* with **62 SQL queries** and flagged **2,268 duplicates**.
+ 
+**Sales dashboard** · *[Power BI](https://github.com/ImTaRunGupTa/E-Commerce_Sales_DashBoard)* · <sub><code>Dashboard project</code></sub>
+> Built a star schema and **15+ DAX measures** for AOV, ASP and repeat rate.
+ 
+**Channel comparison** · *[Marketing Performance](https://github.com/ImTaRunGupTa/Market_Performance_Analysis)* · <sub><code>Project</code></sub>
+> Compared spend, revenue and conversions across **4 channels**.
+ 
+</details>
  
 <details>
 <summary>💼 <b>Business Analyst</b> · <i>"So what should we do?"</i></summary>
@@ -79,20 +94,7 @@
  
 </details>
  
-<details>
-<summary>📊 <b>Data Analyst</b> · <i>"What happened, and why?"</i></summary>
-<br>
- 
-**Data quality audit** · *[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA)* · <sub><code>SQL project</code></sub>
-> Audited *168K rows* with **62 SQL queries** and flagged **2,268 duplicates**.
- 
-**Sales dashboard** · *[Power BI](https://github.com/ImTaRunGupTa/E-Commerce_Sales_DashBoard)* · <sub><code>Dashboard project</code></sub>
-> Built a star schema and **15+ DAX measures** for AOV, ASP and repeat rate.
- 
-**Channel comparison** · *[Marketing Performance](https://github.com/ImTaRunGupTa/Market_Performance_Analysis)* · <sub><code>Project</code></sub>
-> Compared spend, revenue and conversions across **4 channels**.
- 
-</details>
+
  
 ---
  
