@@ -157,7 +157,7 @@ I am building on strong SQL and data quality habits.
 <h3 align="center">🛠 Skill Space</h3>
  
 <p align="center">
-  <a href="https://imtarungupta.github.io/ImTaRunGupTa/"><img src="./assets/space.svg" width="100%" alt="Floating icons: Python, SQL, Power BI, Excel, Scikit-learn, Pandas, NumPy, R, C++, HTML, CSS, Tableau, Git, GitHub, Docker, AWS, Azure, GCP, Jupyter, VS Code, Matplotlib, SciPy, Streamlit, FastAPI, PySpark, PyTorch, TensorFlow"/></a>
+  <a href="https://imtarungupta.github.io/ImTaRunGupTa/"><img src="./assets/space (1).svg" width="100%" alt="Floating icons: Python, SQL, Power BI, Excel, Scikit-learn, Pandas, NumPy, R, C++, HTML, CSS, Tableau, Git, GitHub, Docker, AWS, Azure, GCP, Jupyter, VS Code, Matplotlib, SciPy, Streamlit, FastAPI, PySpark, PyTorch, TensorFlow"/></a>
 </p>
  
 <p align="center"><a href="https://imtarungupta.github.io/ImTaRunGupTa/"><b>🚀 Launch the interactive version</b></a></p>
