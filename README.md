@@ -13,11 +13,11 @@
 </p>
  
 <p align="center">
-  <a href="#-pick-your-view">🎯 Pick a View</a> •
-  <a href="#-how-i-work">🔄 How I Work</a> •
-  <a href="#-project-showcase">🚀 Projects</a> •
-  <a href="#-toolbox">🛠 Toolbox</a> •
-  <a href="#-github-activity">📈 Activity</a>
+  <a href="#-pick-your-view"><img src="https://img.shields.io/badge/%F0%9F%8E%AF%20Pick%20a%20View-2563EB?style=for-the-badge" alt="Pick a View"/></a>
+  <a href="#-how-i-work"><img src="https://img.shields.io/badge/%F0%9F%94%84%20How%20I%20Work-7C3AED?style=for-the-badge" alt="How I Work"/></a>
+  <a href="#-project-showcase"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Projects-DB2777?style=for-the-badge" alt="Projects"/></a>
+  <a href="#-skill-space"><img src="https://img.shields.io/badge/%F0%9F%9B%A0%20Skill%20Space-0891B2?style=for-the-badge" alt="Skill Space"/></a>
+  <a href="#-github-activity"><img src="https://img.shields.io/badge/%F0%9F%93%88%20Activity-16A34A?style=for-the-badge" alt="Activity"/></a>
 </p>
  
 ---
@@ -107,23 +107,57 @@ I am building on strong SQL and data quality habits.
  
 <h3 align="center">🚀 Project Showcase</h3>
  
-<p align="center"><i>Click a card to open the repository.</i></p>
+<p align="center"><i>Real screenshots and results. Click any project to see the code.</i></p>
  
-<p align="center">
-  <a href="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics"><img src="./assets/card-churn.svg" width="49%" alt="churn project"/></a>
-  <a href="https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA"><img src="./assets/card-sales.svg" width="49%" alt="sales project"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/ImTaRunGupTa/Market_Performance_Analysis"><img src="./assets/card-marketing.svg" width="49%" alt="marketing project"/></a>
-  <a href="https://github.com/ImTaRunGupTa/Streaming_Content_Analytics"><img src="./assets/card-streaming.svg" width="49%" alt="streaming project"/></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics"><img src="https://raw.githubusercontent.com/ImTaRunGupTa/Customer_Chrun_Analytics/main/Churn%20Analytics%20Dashboard.png" width="100%" alt="📉 Customer Churn screenshot"/></a>
+<h3>📉 Customer Churn</h3>
+<p><i>Which telecom customers are likely to leave?</i></p>
+<p><b>Result:</b> <b>84% accuracy, 0.89 ROC-AUC</b> on held-out data</p>
+<ul><li>Analysed 6,418 customers</li><li>Built a Random Forest model with 73% recall</li><li>Found 46.5% churn on month-to-month contracts</li></ul>
+<p><code>Python</code> <code>Scikit-learn</code> <code>Power BI</code></p>
+<p><a href="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 📉 Customer Churn"/></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA"><img src="https://raw.githubusercontent.com/ImTaRunGupTa/E-Commerce-SQL-EDA/main/graphs/06_rfm_segments.png" width="100%" alt="🛒 E-Commerce SQL Analysis screenshot"/></a>
+<h3>🛒 E-Commerce SQL Analysis</h3>
+<p><i>Where does the revenue really come from?</i></p>
+<p><b>Result:</b> <b>Repeat customers bring 82.1% of revenue</b></p>
+<ul><li>Wrote 62 queries across 9 SQL files</li><li>Flagged 2,268 duplicate rows</li><li>Ran RFM, cohort and market-basket analysis</li></ul>
+<p><code>SQL</code> <code>Python</code> <code>Matplotlib</code></p>
+<p><a href="https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 🛒 E-Commerce SQL Analysis"/></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ImTaRunGupTa/Market_Performance_Analysis"><img src="https://raw.githubusercontent.com/ImTaRunGupTa/Market_Performance_Analysis/main/Marketing%20Dashboard.png" width="100%" alt="📣 Marketing Performance screenshot"/></a>
+<h3>📣 Marketing Performance</h3>
+<p><i>Which ads and channels perform better?</i></p>
+<p><b>Result:</b> <b>Facebook Ads converted 30.5% better</b> than Google Ads</p>
+<ul><li>A/B tested 5,500 records (Google had 20.8% higher CTR)</li><li>Explored 200,000 campaign records</li><li>Built a 4-channel dashboard</li></ul>
+<p><code>SQL Server</code> <code>Python</code> <code>Power BI</code></p>
+<p><a href="https://github.com/ImTaRunGupTa/Market_Performance_Analysis"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 📣 Marketing Performance"/></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ImTaRunGupTa/Streaming_Content_Analytics"><img src="https://raw.githubusercontent.com/ImTaRunGupTa/Streaming_Content_Analytics/main/Images/Netflix.png" width="100%" alt="🎬 Streaming Content screenshot"/></a>
+<h3>🎬 Streaming Content</h3>
+<p><i>How do Netflix and Prime Video differ?</i></p>
+<p><b>Result:</b> <b>Interactive multi-page dashboard</b> comparing both catalogs</p>
+<ul><li>Cleaned two datasets in Power Query</li><li>Created DAX measures and slicers</li><li>Compared genres, ratings, countries and release trends</li></ul>
+<p><code>Power BI</code> <code>DAX</code> <code>Power Query</code></p>
+<p><a href="https://github.com/ImTaRunGupTa/Streaming_Content_Analytics"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 🎬 Streaming Content"/></a></p>
+</td>
+</tr>
+</table>
  
 ---
  
 <h3 align="center">🛠 Skill Space</h3>
  
 <p align="center">
-  <a href="https://imtarungupta.github.io/ImTaRunGupTa/"><img src="./assets/space (1).svg" width="100%" alt="Floating icons: Python, SQL, Power BI, Excel, Scikit-learn, Pandas, NumPy, R, C++, HTML, CSS, Tableau, Git, GitHub, Docker, AWS, Azure, GCP, Jupyter, VS Code, Matplotlib, SciPy, Streamlit, FastAPI, PySpark, PyTorch, TensorFlow"/></a>
+  <a href="https://imtarungupta.github.io/ImTaRunGupTa/"><img src="./assets/space.svg" width="100%" alt="Floating icons: Python, SQL, Power BI, Excel, Scikit-learn, Pandas, NumPy, R, C++, HTML, CSS, Tableau, Git, GitHub, Docker, AWS, Azure, GCP, Jupyter, VS Code, Matplotlib, SciPy, Streamlit, FastAPI, PySpark, PyTorch, TensorFlow"/></a>
 </p>
  
 <p align="center"><a href="https://imtarungupta.github.io/ImTaRunGupTa/"><b>🚀 Launch the interactive version</b></a></p>
@@ -180,4 +214,5 @@ I am building on strong SQL and data quality habits.
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:2563EB,100:0F172A&height=120&section=footer" width="100%"/>
 </p>
+ 
  
