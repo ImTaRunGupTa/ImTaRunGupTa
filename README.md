@@ -22,7 +22,7 @@
  
 ---
  
-<h2 align="center">👋 About Me</h2>
+<h3 align="center">👋 About Me</h3>
  
 <p align="center">
   🎓 B.Tech, PDPM IIITDM Jabalpur (2027) &nbsp;•&nbsp; CPI 8.3<br>
@@ -33,53 +33,71 @@
  
 ---
  
-<h2 align="center">🎯 Pick Your View</h2>
+<h3 align="center">🎯 Pick Your View</h3>
  
 <p align="center"><i>Click the role you are hiring for.</i></p>
  
 <details>
-<summary><b>📊 Data Analyst</b></summary>
+<summary>📊 <b>Data Analyst</b> · <i>"What happened, and why?"</i></summary>
 <br>
  
-- Audited a **168K-row** retail dataset using SQL
-- Built Power BI dashboards with DAX measures
-- Delivered trend and compliance reports at Convin
+I check the data before I trust it, then turn it into something people can read.
+ 
+- 🔎 **[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA):** audited *168K rows* with *62 SQL queries* and flagged *2,268 duplicates*
+- 📈 **[Dashboard](https://github.com/ImTaRunGupTa/E-Commerce_Sales_DashBoard):** star schema and *15+ DAX measures* for AOV, ASP and repeat rate
+- 📣 **[Marketing Performance](https://github.com/ImTaRunGupTa/Market_Performance_Analysis):** compared spend, revenue and conversions across *4 channels*
  
 </details>
  
 <details>
-<summary><b>💼 Business Analyst</b></summary>
+<summary>💼 <b>Business Analyst</b> · <i>"So what should we do?"</i></summary>
 <br>
  
-- Found repeat customers drove **82.1% of revenue** and recommended a retention focus
-- Reports to PMs and CSMs flagged **40+ issues** for product fixes
-- Segmented leads for targeted campaigns, cutting time-to-contact by about **25%**
+I connect numbers to a decision and explain it to the people who act on it.
+ 
+- 💰 **[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA):** repeat customers drove ***82.1% of revenue***, so I recommended a retention-led strategy
+- 🤝 **Convin:** reports to PMs and CSMs flagged ***40+ issues*** for product fixes
+- 🎯 **Momento:** segmented leads for 3 campaigns, cutting time-to-contact by about ***25%***
  
 </details>
  
 <details>
-<summary><b>🤖 Data Science</b></summary>
+<summary>🤖 <b>Data Science</b> · <i>"What happens next?"</i></summary>
 <br>
  
-- Random Forest churn model: **84% accuracy, 73% recall, 0.89 ROC-AUC**
-- Exploratory analysis with Pandas, Matplotlib and Seaborn
-- NLP keyword and phrase analysis on AI bot call transcripts
+I build models and report how well they really perform.
+ 
+- 📉 **[Customer Churn](https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics):** Random Forest with ***84% accuracy***, *73% recall* and *0.89 ROC-AUC*
+- 🗣️ **Convin:** NLP keyword and phrase analysis raised issue detection coverage by about *20%*
+- 🏆 **Decode-X:** *2nd position* in a Machine Learning hackathon
  
 </details>
  
 <details>
-<summary><b>⚙️ Data Engineering</b></summary>
+<summary>⚙️ <b>Data Engineering</b> · <i>"Can we trust the pipeline?"</i></summary>
 <br>
  
-- ETL concepts: source-to-target flow, inserts and upserts
-- SQL data quality checks for nulls, duplicates and business rules
-- Star schema modeling for reporting
+I am building on strong SQL and data quality habits.
+ 
+- 🧱 **ETL concepts:** source-to-target flow, inserts and upserts
+- ✅ **[E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA):** checks for nulls, duplicates, business rules and outliers
+- 🎬 **[Streaming Content](https://github.com/ImTaRunGupTa/Streaming_Content_Analytics):** cleaned and standardized two catalogs in *Power Query*
  
 </details>
  
 ---
  
-<h2 align="center">🔄 How I Work</h2>
+<h3 align="center">💼 Experience</h3>
+ 
+**Data Labs Intern** · *Convin* · <sub><code>Oct 2026 – Present</code></sub>
+> Evaluated **500+ AI bot call transcripts** on *20+ quality parameters* and reduced manual review time by about **15%**.
+ 
+**Growth Analyst Intern** · *Momento (Humora Technologies)* · <sub><code>Feb 2026 – May 2026</code></sub>
+> Cleaned **250+ lead records** in Excel and improved demo scheduling success by about **20%**.
+ 
+---
+ 
+<h3 align="center">🔄 How I Work</h3>
  
 <p align="center">
   <img src="./assets/pipeline.svg" width="100%" alt="Question, extract, clean, analyze, visualize, decide"/>
@@ -87,40 +105,50 @@
  
 ---
  
-<h2 align="center">🚀 Project Showcase</h2>
+<h3 align="center">🚀 Project Showcase</h3>
  
-<div align="center">
- 
-| Project | What it answers | Tools |
-|---------|-----------------|-------|
-| [📉 Customer Churn](https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics) | Who is likely to leave, and why? | Python, Random Forest, Power BI |
-| [🛒 E-Commerce Sales](https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA) · [Dashboard](https://github.com/ImTaRunGupTa/E-Commerce_Sales_DashBoard) | What drives revenue? | SQL, Python, Power BI |
-| [📣 Marketing Performance](https://github.com/ImTaRunGupTa/Market_Performance_Analysis) | Which channels perform? | Python, Power BI |
-| [🎬 Streaming Content](https://github.com/ImTaRunGupTa/Streaming_Content_Analytics) | How do Netflix and Prime compare? | Power BI, Power Query, DAX |
- 
-</div>
- 
----
- 
-<h2 align="center">🛠 Toolbox</h2>
+<p align="center"><i>Click a card to open the repository.</i></p>
  
 <p align="center">
-  <img src="./assets/toolbox.svg" width="100%" alt="SQL, SQL Server, MySQL, Excel, Power BI, DAX, Power Query, Tableau, Python, Pandas, NumPy, Seaborn, Scikit-learn, SciPy, Matplotlib, Statistics, Git, GitHub, Jupyter, VS Code"/>
+  <a href="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics"><img src="./assets/card-churn.svg" width="49%" alt="churn project"/></a>
+  <a href="https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA"><img src="./assets/card-sales.svg" width="49%" alt="sales project"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ImTaRunGupTa/Market_Performance_Analysis"><img src="./assets/card-marketing.svg" width="49%" alt="marketing project"/></a>
+  <a href="https://github.com/ImTaRunGupTa/Streaming_Content_Analytics"><img src="./assets/card-streaming.svg" width="49%" alt="streaming project"/></a>
 </p>
  
 ---
  
-<h2 align="center">📈 GitHub Activity</h2>
+<h3 align="center">🛠 Toolbox</h3>
+ 
+<p align="center">
+  <img src="./assets/toolbox.svg" width="100%" alt="SQL, MySQL, SQL Server, Power BI, DAX, Power Query, Tableau, Excel, Python, Pandas, NumPy, SciPy, Seaborn, Scikit-learn, Matplotlib, Git, Jupyter, VS Code"/>
+</p>
+ 
+---
+ 
+<h3 align="center">🏅 Certificates & Achievements</h3>
+ 
+<p align="center">
+  🎓 <b>Google Data Analytics</b> Certificate <i>(Coursera)</i><br>
+  🧮 <b>HackerRank SQL</b> <i>Intermediate &amp; Advanced</i><br>
+  📊 <b>Deloitte Australia</b> Data Analytics Job Simulation <i>(Forage)</i><br>
+  🥈 <b>2nd position</b>, <i>Decode-X ML Hackathon</i><br>
+  ⚔️ <b>Codeforces</b> max 1296 <i>(Pupil)</i> &nbsp;•&nbsp; <b>CodeChef</b> <i>3 Stars</i>
+</p>
+ 
+---
+ 
+<h3 align="center">📈 GitHub Activity</h3>
  
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ImTaRunGupTa&theme=tokyonight&hide_border=true&hide_longest_streak=true" alt="Contributions and current streak"/>
 </p>
  
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/ImTaRunGupTa/ImTaRunGupTa/output/snake-dark.svg" alt="Contribution snake"/>
 </p>
-
  
 <p align="center">
   <a href="https://github.com/ImTaRunGupTa?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20my%20repositories-2563EB?style=for-the-badge&logo=github"/></a>
