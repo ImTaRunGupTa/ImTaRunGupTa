@@ -112,40 +112,64 @@ I am building on strong SQL and data quality habits.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics"><img src="https://raw.githubusercontent.com/ImTaRunGupTa/Customer_Chrun_Analytics/main/Churn%20Analytics%20Dashboard.png" width="100%" alt="📉 Customer Churn screenshot"/></a>
+<a href="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics"><img src="./assets/shot-churn.png" width="100%" alt="📉 Customer Churn screenshot"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA"><img src="./assets/shot-sales.png" width="100%" alt="🛒 E-Commerce SQL Analysis screenshot"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>📉 Customer Churn</h3>
 <p><i>Which telecom customers are likely to leave?</i></p>
 <p><b>Result:</b> <b>84% accuracy, 0.89 ROC-AUC</b> on held-out data</p>
 <ul><li>Analysed 6,418 customers</li><li>Built a Random Forest model with 73% recall</li><li>Found 46.5% churn on month-to-month contracts</li></ul>
-<p><code>Python</code> <code>Scikit-learn</code> <code>Power BI</code></p>
-<p><a href="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 📉 Customer Churn"/></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA"><img src="https://raw.githubusercontent.com/ImTaRunGupTa/E-Commerce-SQL-EDA/main/graphs/06_rfm_segments.png" width="100%" alt="🛒 E-Commerce SQL Analysis screenshot"/></a>
 <h3>🛒 E-Commerce SQL Analysis</h3>
 <p><i>Where does the revenue really come from?</i></p>
 <p><b>Result:</b> <b>Repeat customers bring 82.1% of revenue</b></p>
 <ul><li>Wrote 62 queries across 9 SQL files</li><li>Flagged 2,268 duplicate rows</li><li>Ran RFM, cohort and market-basket analysis</li></ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><code>Python</code> <code>Scikit-learn</code> <code>Power BI</code></p>
+<p><a href="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 📉 Customer Churn"/></a></p>
+</td>
+<td width="50%" valign="top">
 <p><code>SQL</code> <code>Python</code> <code>Matplotlib</code></p>
 <p><a href="https://github.com/ImTaRunGupTa/E-Commerce-SQL-EDA"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 🛒 E-Commerce SQL Analysis"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ImTaRunGupTa/Market_Performance_Analysis"><img src="https://raw.githubusercontent.com/ImTaRunGupTa/Market_Performance_Analysis/main/Marketing%20Dashboard.png" width="100%" alt="📣 Marketing Performance screenshot"/></a>
+<a href="https://github.com/ImTaRunGupTa/Market_Performance_Analysis"><img src="./assets/shot-marketing.png" width="100%" alt="📣 Marketing Performance screenshot"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ImTaRunGupTa/Streaming_Content_Analytics"><img src="./assets/shot-streaming.png" width="100%" alt="🎬 Streaming Content screenshot"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>📣 Marketing Performance</h3>
 <p><i>Which ads and channels perform better?</i></p>
 <p><b>Result:</b> <b>Facebook Ads converted 30.5% better</b> than Google Ads</p>
 <ul><li>A/B tested 5,500 records (Google had 20.8% higher CTR)</li><li>Explored 200,000 campaign records</li><li>Built a 4-channel dashboard</li></ul>
-<p><code>SQL Server</code> <code>Python</code> <code>Power BI</code></p>
-<p><a href="https://github.com/ImTaRunGupTa/Market_Performance_Analysis"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 📣 Marketing Performance"/></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ImTaRunGupTa/Streaming_Content_Analytics"><img src="https://raw.githubusercontent.com/ImTaRunGupTa/Streaming_Content_Analytics/main/Images/Netflix.png" width="100%" alt="🎬 Streaming Content screenshot"/></a>
 <h3>🎬 Streaming Content</h3>
 <p><i>How do Netflix and Prime Video differ?</i></p>
 <p><b>Result:</b> <b>Interactive multi-page dashboard</b> comparing both catalogs</p>
 <ul><li>Cleaned two datasets in Power Query</li><li>Created DAX measures and slicers</li><li>Compared genres, ratings, countries and release trends</li></ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><code>SQL Server</code> <code>Python</code> <code>Power BI</code></p>
+<p><a href="https://github.com/ImTaRunGupTa/Market_Performance_Analysis"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 📣 Marketing Performance"/></a></p>
+</td>
+<td width="50%" valign="top">
 <p><code>Power BI</code> <code>DAX</code> <code>Power Query</code></p>
 <p><a href="https://github.com/ImTaRunGupTa/Streaming_Content_Analytics"><img src="https://img.shields.io/badge/View%20project-2563EB?style=for-the-badge&logo=github" alt="View 🎬 Streaming Content"/></a></p>
 </td>
