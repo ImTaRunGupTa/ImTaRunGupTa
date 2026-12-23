@@ -116,11 +116,11 @@
   <img src="https://streak-stats.demolab.com?user=ImTaRunGupTa&theme=tokyonight&hide_border=true&hide_longest_streak=true" alt="Contributions and current streak"/>
 </p>
  
-<!-- Remove this comment's opening and closing lines after the "Generate snake" action succeeds
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/ImTaRunGupTa/ImTaRunGupTa/output/snake-dark.svg" alt="Contribution snake"/>
 </p>
--->
+
  
 <p align="center">
   <a href="https://github.com/ImTaRunGupTa?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20my%20repositories-2563EB?style=for-the-badge&logo=github"/></a>
