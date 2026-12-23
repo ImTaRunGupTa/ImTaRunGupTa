@@ -225,7 +225,7 @@
 <h3 align="center">📈 GitHub Activity</h3>
  
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ImTaRunGupTa&theme=tokyonight&hide_border=true&hide_longest_streak=true" alt="Contributions and current streak"/>
+ <img src="https://streak-stats.demolab.com?user=ImTaRunGupTa&theme=tokyonight&hide_border=true&hide_longest_streak=true&v=2" alt="Contributions and current streak"/>
 </p>
  
 <p align="center">
