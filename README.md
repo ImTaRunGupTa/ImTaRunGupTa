@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:22D3EE&height=220&section=header&text=Tarun%20Gupta&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=From%20Raw%20Data%20to%20Business%20Decisions&%20&%20Predictions&descAlignY=60" width="100%" alt="Tarun Gupta"/>
+  <img src="./assets/header.svg" width="100%" alt="Tarun Gupta"/>
 </p>
  
 <p align="center">
