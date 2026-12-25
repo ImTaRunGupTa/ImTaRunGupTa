@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="./assets/header.svg" width="100%" alt="Tarun Gupta"/>
 </p>
@@ -17,7 +16,7 @@
   <a href="#-pick-your-view"><img src="https://img.shields.io/badge/%F0%9F%8E%AF%20Pick%20a%20View-2563EB?style=for-the-badge" alt="Pick a View"/></a>
   <a href="#-how-i-work"><img src="https://img.shields.io/badge/%F0%9F%94%84%20How%20I%20Work-7C3AED?style=for-the-badge" alt="How I Work"/></a>
   <a href="#-project-showcase"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Projects-DB2777?style=for-the-badge" alt="Projects"/></a>
-  <a href="#-skill-space"><img src="https://img.shields.io/badge/%F0%9F%9B%A0%20Skill%20Space-0891B2?style=for-the-badge" alt="Skill Space"/></a>
+  <a href="#-toolbox"><img src="https://img.shields.io/badge/%F0%9F%9B%A0%20Toolbox-0891B2?style=for-the-badge" alt="Toolbox"/></a>
   <a href="#-github-activity"><img src="https://img.shields.io/badge/%F0%9F%93%88%20Activity-16A34A?style=for-the-badge" alt="Activity"/></a>
 </p>
  
@@ -48,7 +47,7 @@
 <h3 align="center">🎯 Pick Your View</h3>
  
 <p align="center"><i>Click the role you are hiring for.</i></p>
-
+ 
 <details>
 <summary>📊 <b>Data Analyst</b> · <i>"What happened, and why?"</i></summary>
 <br>
@@ -94,7 +93,7 @@
  
 </details>
  
-
+ 
  
 ---
  
@@ -179,13 +178,11 @@
  
 ---
  
-<h3 align="center">🛠 Skill Space</h3>
+<h3 align="center">🛠 Toolbox</h3>
  
 <p align="center">
-  <a href="https://imtarungupta.github.io/ImTaRunGupTa/"><img src="./assets/space (1).svg" width="100%" alt="Floating icons: Python, SQL, Power BI, Excel, Scikit-learn, Pandas, NumPy, R, C++, HTML, CSS, Tableau, Git, GitHub, Docker, AWS, Azure, GCP, Jupyter, VS Code, Matplotlib, SciPy, Streamlit, FastAPI, PySpark, PyTorch, TensorFlow"/></a>
+  <img src="./assets/toolbox.svg" width="600" alt="Python, SQL, Power BI, Excel, Tableau, Pandas, NumPy, Matplotlib, SciPy, Scikit-learn, PyTorch, TensorFlow, Jupyter, PySpark, R, C++, HTML, CSS, FastAPI, Streamlit, VS Code, Git, GitHub, Docker, AWS, Azure, GCP"/>
 </p>
- 
-<p align="center"><a href="https://imtarungupta.github.io/ImTaRunGupTa/"><b>🚀 Launch the interactive version</b></a></p>
  
 <details>
 <summary><b>Where I used them</b></summary>
@@ -239,5 +236,4 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:2563EB,100:0F172A&height=120&section=footer" width="100%"/>
 </p>
- 
  
